@@ -1,6 +1,6 @@
 # Photo sources
 
-The photos on this website, and where each one comes from.
+This list is made from site.config.ts. Change it there, not here.
 
 | File | Shows | Source | Sample |
 | --- | --- | --- | --- |
