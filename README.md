@@ -1,6 +1,6 @@
 # Demo websites
 
-Finished sample websites, each in its own folder. The companies, phone numbers and reviews are made up.
+Finished sample websites, each in its own folder. The companies, phone numbers, prices and reviews are made up.
 
 | Folder | Address |
 | --- | --- |
